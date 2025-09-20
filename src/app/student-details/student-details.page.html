@@ -1,0 +1,27 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="secondary">
+    <ion-title>Student Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Student Details</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-card *ngIf="student">
+    <ion-card-content>
+      <ion-card-title><b>Name:</b> {{ student.name }}</ion-card-title>
+      <ion-card-subtitle><b>Email:</b> {{ student.email }}</ion-card-subtitle>
+
+      <p><strong>Address:</strong> {{ student.address }}</p>
+      <p><strong>Birthdate:</strong> {{ student.birthdate }}</p>
+      <p><strong>Roll Number:</strong> {{ student.rollnumber }}</p>
+      <p><strong>Gender:</strong> {{ student.gender }}</p>
+      <p><strong>Course:</strong> {{ student.course }}</p>
+      <p><strong>Hobbies:</strong> {{ student.hobbies }}</p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
